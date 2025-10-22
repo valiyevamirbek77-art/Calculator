@@ -1,0 +1,30 @@
+        .calc { 
+            background: white; /* Oq fon */
+            padding: 20px; /* Ichki chet bo'shlig'i */
+            border-radius: 10px; /* Burchaklarni yumaloq qilish */
+            width: 200px; /* Eni */
+            margin: 0 auto; /* Markazga joylash */
+        }
+        
+        #display { 
+            width: 100%; /* To'liq en */
+            height: 40px; /* Balandligi */
+            margin-bottom: 10px; /* Pastki chet */
+            text-align: right; /* Matn o'ng tomonda */
+            padding: 5px; /* Ichki chet */
+            font-size: 18px; /* Matn o'lchami */
+        }
+        
+        .buttons { 
+            display: grid; /* Grid layout */
+            grid-template-columns: repeat(4, 1fr); /* 4 ta ustun */
+            gap: 5px; /* Tugmalar orasidagi masofa */
+        }
+        
+        button { 
+            height: 40px; /* Tugma balandligi */
+            border: none; /* Chegarasiz */
+            background: #e0e0e0; /* Kulrang fon */
+            cursor: pointer; /* Sichqoncha ko'rsatgichi */
+            font-size: 16px; /* Matn o'lchami */
+        }
